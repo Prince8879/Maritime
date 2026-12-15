@@ -830,3 +830,6 @@ one line each in `MaritimeAI.jsx`'s Recommendation section and `api.py`'s
   build (`npm run build` → static files in `frontend/dist/`) would need an `VITE_API_BASE`
   environment variable pointed at wherever `api.py` is actually deployed (`api.js` already
   reads `import.meta.env.VITE_API_BASE`, defaulting to same-origin `/api/...` if unset).
+
+  ## Author
+  Prince Tiwari 
